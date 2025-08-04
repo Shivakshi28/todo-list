@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+  <h1>My Todo List</h1>
+  <form id="todo-form">
+    <div class="tit">
+      <span>Title</span> <br>
+    <input type="text" id="title" placeholder="Task title" required />
+    </div>
+    <div class="des">
+      <span>Description</span><br>
+      <input type="text" id="desc" placeholder="Description" /></div>
+    <button class="btn" type="submit">Add Task</button> <br>
+    <button class="btn2" type="button" onclick="showTasks()">Show Tasks</button>
+<button class="btn3" type="button" onclick="hideTasks()">Hide Tasks</button>
+
+  </form>
+</div>
+  <div>
+  <ol id="tasks"></ol>
+  
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

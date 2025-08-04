@@ -1,0 +1,147 @@
+*{
+    text-align: center;
+}
+body{
+    background: linear-gradient(135deg, rgb(132, 168, 172), #d6e8eb);
+    min-height: 100vh;
+}
+ol {
+    list-style-position: inside; /* Makes the numbers move inside the content box */
+    text-align: center;
+    padding-left: 0; /* Optional: Remove default indentation */
+}
+
+ol {
+    list-style-position: inside; /* Makes the numbers move inside the content box */
+    text-align: center;
+    padding-left: 0; /* Optional: Remove default indentation */
+}
+
+ol li {
+    margin-bottom: 10px;
+}
+#todo-form{
+    margin-bottom: 90px;
+    margin-top: 90px;
+   
+
+    
+}
+span{
+    font-size: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight:bold;
+}
+input{
+    margin-top: 10px;
+    border-radius: 2px;
+    width: 250px ;
+    height: 50px;
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif;
+}
+#title{
+    height: 30px;
+}
+.tit{
+    margin-bottom: 30px;
+}
+
+.btn{
+    margin-top: 45px;
+    border-radius: 2px;
+    border-width: 4px;
+    border-color:deepskyblue;
+    width: 95px;
+    height: 30px;
+    font-size:14px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.btn2{
+    margin-top: 15px;
+    border-radius: 4px;
+    border-width: 4px;
+    border-color:rgb(19, 190, 19);
+    width: 100px;
+    height: 30px;
+    font-size:13px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.btn3{
+    margin-top: 15px;
+    margin-left: 20px;
+    border-radius: 4px;
+    border-width: 4px;
+    border-color:rgb(180, 12, 12);
+    width: 100px;
+    height: 30px;
+    font-size:13px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container{
+    border: 2px solid #333;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 40px auto;
+  background-color:aliceblue;
+  box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 500px;
+}
+
+
+
+
+#tasks {
+  list-style-position: inside;
+  padding: 0;
+  margin-top: 30px;
+  text-align: center;
+  display: none;
+}
+
+#tasks li {
+  background-color: aliceblue;
+  border: 1px solid #ccc;
+  padding: 12px 20px;
+  margin: 10px auto;
+  width: fit-content;
+  max-width: 90%;
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+#tasks {
+  list-style-position: inside;
+  counter-reset: none;
+}
+
+
+
+/* Buttons inside tasks */
+#tasks button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  background-color: #f0f0f0;
+  border: 1px solid #888;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#tasks button:hover {
+  background-color: #dcdcdc;
+}
+
+/* Optional: green tick for completed tasks */
+.completed {
+  color: green;
+  text-decoration: line-through;
+  font-style: italic;
+}
